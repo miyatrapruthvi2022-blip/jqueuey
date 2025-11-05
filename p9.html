@@ -1,0 +1,22 @@
+Write a jQuery to show the fade effect on image while user click on fade in 
+image will show and while click on fade out image will hide.
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+			$("#fadein").click(function(){
+			  $("#image").fadeIn();
+			});
+			$("#fadeout").click(function(){
+			  $("#image").fadeOut();
+			});
+		});
+	</script>
+</head>
+<body>
+	<img src="t2.png" id="image">
+	<input type="button"id="fadein"value="Fade In">
+	<input type="button"id="fadeout"value="Fade Out">
+</body>
+</html>

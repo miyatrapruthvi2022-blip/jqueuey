@@ -1,0 +1,21 @@
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+			$("#color").change(function(){
+				$("body").css("background-color",$(this).val());
+			});
+		});
+	</script>
+</head>
+<body>
+	<select id="color">
+		<option value="white">White</option>
+		<option value="blue">blue</option>
+		<option value="black">black</option>
+		<option value="green">green</option>
+		<option value="pink">pink</option>
+	</select>
+</body>
+</html>

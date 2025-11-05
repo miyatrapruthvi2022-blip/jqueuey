@@ -1,0 +1,25 @@
+Write jQuery for paragraph hide and show when click on title of paragraph that 
+paragraph only show rest of paragraphs will hide make 4 paragraphs with title. 
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+			$("h1").click(function(){
+				$("p").hide();
+				$(this).next("p").show();
+			});
+		});
+	</script>
+</head>
+<body>
+	<h1>Heading 1</h1>
+	<p>Demao of the paragraph in the 1</p>
+	<h1>Heading 2</h1>
+	<p>Demao of the paragraph in the 1</p>
+	<h1>Heading 3</h1>
+	<p>Demao of the paragraph in the 1</p>
+	<h1>Heading 4</h1>
+	<p>Demao of the paragraph in the 1</p>
+</body>
+</html>

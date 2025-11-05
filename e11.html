@@ -1,0 +1,32 @@
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+		   $("#btn").click(function(){
+		    let num=parseInt($("#no").val());
+			if(isNaN(num) || num <1)
+			{
+				alert("Enter valid number and gerter than 0");
+				return;
+			}
+			else
+			{
+			 let ans="";
+				for(i=1;i<=10;i++)
+				{
+					ans +=`${num} x ${i}=${num *i} <br>`;
+					
+				}
+				$("#r1").html(ans);
+			}
+		   });
+		});
+	</script>
+</head>
+<body>
+	<input type="text" id="no"><br>
+	<button id="btn">Click here</button>
+	<p id="r1"></p>
+</body>
+</html>

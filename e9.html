@@ -1,0 +1,20 @@
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+			$("#fadeOut").click(function(){
+				$("#ima").fadeOut();
+			});
+			$("#fadeIn").click(function(){
+				$("#ima").fadeIn();
+			});
+		});
+	</script>
+</head>
+<body>
+	<img src="t1.png" id="ima">
+	<input type="button" id="fadeOut"value="Fade Out">
+	<input type="button" id="fadeIn"value="Fade In">
+</body>
+</html>

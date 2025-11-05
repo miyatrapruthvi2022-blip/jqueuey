@@ -1,0 +1,23 @@
+Write a jQuery for change the background color ofweb page, select background 
+color from dropdown list.<br> 
+<html>
+<head>
+	<script src="jquery.js"></script>
+	<script>
+		$(document).ready(function(){
+			$("#color").change(function(){
+			 $("body").css("background-color",$(this).val());
+			});
+		});
+	</script>
+</head>
+<body>		
+	<select id="color">
+		<option value="white">White</option>
+		<option value="black">Black</option>
+		<option value="pink">Pink</option>
+		<option value="green">Green</option>
+		<option value="purple">purple</option>
+	</select>
+</body>
+</html>
